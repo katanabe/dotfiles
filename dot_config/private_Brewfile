@@ -95,8 +95,6 @@ cask "claude"
 cask "clipy"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# Write, edit, and chat about your code with AI
-cask "grok-build-app"
 # Online diagram software
 cask "drawio"
 # Client for the Dropbox cloud storage service
@@ -109,6 +107,8 @@ cask "gcloud-cli"
 cask "ghostty"
 # Web browser
 cask "google-chrome"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Password manager application and digital vault
 cask "keeper-password-manager"
 # Customise mouse behavior
